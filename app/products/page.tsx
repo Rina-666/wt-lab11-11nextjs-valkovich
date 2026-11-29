@@ -137,6 +137,7 @@ export default async function Products() {
                     {products.map((product) => (
                         <ProductCard
                             key={product.id}
+                            id={product.id}
                             name={product.name}
                             price={product.price}
                             category={product.category}
@@ -181,6 +182,25 @@ export default async function Products() {
                             gap: "8px",
                             padding: "11px 22px",
                             borderRadius: "14px",
+                            background: "#ffffff",
+                            color: "#16324f",
+                            textDecoration: "none",
+                            fontWeight: 600,
+                            border: "1.5px solid #b6d8f7",
+                            boxShadow: "0 4px 14px rgba(22, 50, 79, 0.08)",
+                        }}
+                    >
+                        ⛄ О приложении
+                    </Link>
+
+                    <Link
+                        href="/contacts"
+                        style={{
+                            display: "inline-flex",
+                            alignItems: "center",
+                            gap: "8px",
+                            padding: "11px 22px",
+                            borderRadius: "14px",
                             background: "linear-gradient(135deg, #d62828, #b51717)",
                             color: "#ffffff",
                             textDecoration: "none",
@@ -188,7 +208,7 @@ export default async function Products() {
                             boxShadow: "0 6px 18px rgba(214, 40, 40, 0.28)",
                         }}
                     >
-                        ⛄ О приложении
+                        🏛️ Контакты
                     </Link>
                 </div>
 

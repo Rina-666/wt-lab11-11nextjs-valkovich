@@ -188,6 +188,26 @@ export default function Home() {
                                 🎁 Книги
                             </Link>
                         </li>
+                        <li>
+                            <Link
+                                href="/contacts"
+                                style={{
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    gap: "8px",
+                                    padding: "12px 24px",
+                                    borderRadius: "14px",
+                                    background: "#ffffff",
+                                    color: "#16324f",
+                                    textDecoration: "none",
+                                    fontWeight: 600,
+                                    border: "1.5px solid #b6d8f7",
+                                    boxShadow: "0 4px 14px rgba(22, 50, 79, 0.08)",
+                                }}
+                            >
+                                🏛️ Контакты
+                            </Link>
+                        </li>
                     </ul>
                 </nav>
 
